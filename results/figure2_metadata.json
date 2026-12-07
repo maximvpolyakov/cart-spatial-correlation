@@ -1,0 +1,27 @@
+{
+  "epsilon": 0.2,
+  "N": 1200,
+  "profiles": "f=g=cos(pi*y)",
+  "d_range": [
+    0.008,
+    1.5
+  ],
+  "d_samples": 301,
+  "root_xtol": 1e-10,
+  "root_rtol": 1e-12,
+  "eigenvalue_atol_requested": 1e-12,
+  "galerkin_modes": 40,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "d_star": 0.19757381106104996,
+  "rho_star": 0.9799743586625456,
+  "root_residual": 5.893063814710331e-13,
+  "galerkin_d_star": 0.19757369823979376,
+  "absolute_root_difference": 1.1282125619849204e-07,
+  "observed_mesh_orders": [
+    1.9996589612585811,
+    2.0120338846114554
+  ],
+  "sampled_sign_change_check": "passed"
+}
